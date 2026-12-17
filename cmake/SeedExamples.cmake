@@ -1,0 +1,8 @@
+file(MAKE_DIRECTORY "${DEST}")
+file(GLOB examples "${SOURCE}/*")
+foreach(example IN LISTS examples)
+    get_filename_component(name "${example}" NAME)
+    if(NOT EXISTS "${DEST}/${name}")
+        file(COPY "${example}" DESTINATION "${DEST}")
+    endif()
+endforeach()

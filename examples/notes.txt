@@ -1,0 +1,6 @@
+MiniIDE example workspace
+
+Open hello.cpp and press F5 to compile and run.
+Expected output:
+Hello from MiniIDE!
+Sum: 120

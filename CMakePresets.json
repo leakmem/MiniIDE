@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {"name":"windows-x64", "displayName":"Windows x64 (VS 2026)", "generator":"Visual Studio 18 2026", "architecture":"x64", "binaryDir":"${sourceDir}/build"}
+  ],
+  "buildPresets": [
+    {"name":"release", "configurePreset":"windows-x64", "configuration":"Release"}
+  ]
+}
